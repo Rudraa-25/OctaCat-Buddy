@@ -1,0 +1,6 @@
+# OctaCat Buddy - Python Dependencies
+
+python-telegram-bot>=21.0   # Telegram bot library
+requests>=2.31.0            # HTTP requests for GitHub API
+python-dotenv>=1.0.0        # Load environment variables
+apscheduler>=3.10.0         # Schedule weekly reports
